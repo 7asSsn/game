@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- ?======= bootstrap ======= -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- ?======= css style ======= -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cedarville+Cursive&display=swap" rel="stylesheet">
+    <title>Games</title>
+</head>
+
+<body>
+    <section class="games" id="games">
+        <div class="header d-flex justify-content-center align-items-center ">
+            <img src="gama.jpg" class="w-100" alt="game image">
+            <div class="overlayer"></div>
+        </div>
+        <!-- === navBar === -->
+        <nav class="navbar navbar-expand-lg bg-body-tertiary m-auto  position-sticky top-0 z-3 col-md-6 col-lg-9">
+            <div class="container">
+                <h5 class="navbar-brand mb-0 text-uppercase "><img class="w-100" src="Gamelogo/gameLogo.png" alt="">
+                    GAMES REVIEWS</h5>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button> 
+                <div class="small m-e collapse navbar-collapse " id="navbarNav">
+                    <ul class="navbar-nav menu ms-auto">
+
+                        <li class="nav-item">
+                            <a role="button" class="nav-link active text-uppercase" aria-current="page"
+                                data-category="mmorpg" href="#">mmorpg</a>
+                        </li>
+                        <li class="nav-item">
+                            <a role="button" class="nav-link text-uppercase" data-category="shooter"
+                                href="#">shooter</a>
+                        </li>
+                        <li class="nav-item">
+                            <a role="button" class="nav-link text-uppercase" data-category="sailing"
+                                href="#">sailing</a>
+                        </li>
+                        <li class="nav-item">
+                            <a role="button" class="nav-link text-uppercase" data-category="permadeath"
+                                href="#">permadeath</a>
+                        </li>
+                        <li class="nav-item">
+                            <a role="button" class="nav-link text-uppercase" data-category="superhero"
+                                href="#">superhero</a>
+                        </li>
+                        <li class="nav-item">
+                            <a role="button" class="nav-link text-uppercase" data-category="pixel" href="#">pixel</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <!-- === card game === -->
+        <main class="carde container my-5 home">
+            <section class="position-relative">
+                <div id="gameData" class="row row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-4 g-4">
+                    <!-- cards تتضاف هنا ديناميكياً بواسطة JS -->
+                </div>
+            </section>
+        </main>
+    </section>
+    <section class="details d-none position-fixed top-0 start-0 w-100 h-100 z-3" id="details">
+        <div class="container">
+            <header class="hstack justify-content-between">
+                <h1 class="text-center h3 py-3">
+                    Details Game
+                </h1>
+                <button class="btn-close btn-close-white" id="btnClose"></button>
+            </header>
+            <div class="row g-4" id="detailsContent">
+
+
+            </div>
+        </div>
+    </section>
+
+
+    <div class="loading d-none">
+        <img src="Rolling@1x-1.0s-203px-203px.svg" alt="">
+    </div>
+    <!-- ?======= bootstrap js======= -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <!-- ?======= js ======= -->
+    <script src="js/index.js" type="module"></script>
+
+</body>
+
+</html>
